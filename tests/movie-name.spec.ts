@@ -9,3 +9,4 @@ test('submits and displays the movie name', async ({ page }) => {
   await expect(page.getByText('You entered: Avengers')).toBeVisible();
   await page.waitForTimeout(10_000);
 });
+
